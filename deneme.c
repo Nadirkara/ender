@@ -8,12 +8,12 @@ int main()
     constantR=0.82;
     printf("kabin hacmi giriniz:");
     scanf("%d",&volum);
-    printf("kabdaki mol sayisini giriniz:");
+    printf("kabda ki mol sayisini giriniz:");
     scanf("%d",&numberOfMoles);
-    printf("ortam sicakliğini giriniz:");
+    printf("ortam sicakligini giriniz:");
     scanf("%d",&heat);
     pressure=(numberOfMoles*constantR*heat)/volum;
-    printf("basinç değeri:%.2f\n\n\n",pressure);
+    printf("basinc degeri not: fatihe anlat:%.2f\n\n\n",pressure);
 
     return 0;
 }
